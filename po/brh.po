@@ -1,0 +1,296 @@
+# Brahui translation for Decibels.
+# Copyright (C) 2026 Decibels COPYRIGHT HOLDER
+# This file is distributed under the same license as the Decibels package.
+# Hammad Mengal <hammadalo99@gmail.com>, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Decibels main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/decibels/-/issues\n"
+"POT-Creation-Date: 2026-04-11 17:13+0000\n"
+"PO-Revision-Date: 2026-10-23 20:53+0500\n"
+"Last-Translator: Hammad Mengal <hammadalo99@gmail.com>\n"
+"Language-Team: Brahui\n"
+"Language: brh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.11.70\n"
+
+#: data/drag-overlay.blp:17
+msgid "Drop Here to Open"
+msgstr "ملنگ کن داڑے بِٹبو"
+
+#: data/empty.blp:10
+msgid "Play Audio Files"
+msgstr "بننگ کن فائل اتے چلیفبو"
+
+#: data/empty.blp:11
+msgid "Drag and drop audio files here"
+msgstr "بننگ کن فائل اتے داڈے اتبو و بٹبو"
+
+#: data/empty.blp:18
+msgid "_Open…"
+msgstr "_ملبو…"
+
+#: data/error.blp:11 src/drag-overlay.ts:69 src/window.ts:126 src/window.ts:177
+#: src/window.ts:196 src/window.ts:216
+msgid "File Cannot Be Played"
+msgstr "فائل چلیفنگ مفک"
+
+#: data/error.blp:18
+msgid "_Try Again…"
+msgstr "_پدا وار اس خلبو…"
+
+#: data/header.blp:11
+msgid "Main Menu"
+msgstr "اصل مینو"
+
+#: data/header.blp:19
+msgid "New Window"
+msgstr "پوسکن ونڈو"
+
+#: data/header.blp:24
+msgid "Open…"
+msgstr "ملبو…"
+
+#: data/header.blp:31
+msgid "Show in _Files"
+msgstr "_فائل اتیٹ نشان ایتبو"
+
+#: data/header.blp:39
+msgid "_Keyboard Shortcuts"
+msgstr "_کیبورڈ نا گونڈیک"
+
+#: data/header.blp:44
+msgid "_About Audio Player"
+msgstr "توار چلیفوک نا _باروٹ"
+
+#: data/org.gnome.Decibels.desktop.in.in:2
+#: data/org.gnome.Decibels.desktop.in.in:3
+#: data/org.gnome.Decibels.metainfo.xml.in.in:4 data/window.blp:8
+#: src/application.ts:27
+msgid "Audio Player"
+msgstr "توار چلیفوک"
+
+#: data/org.gnome.Decibels.desktop.in.in:4
+#: data/org.gnome.Decibels.metainfo.xml.in.in:5
+msgid "Play audio files"
+msgstr "تواری ا فائلاتے چلیفبو"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Decibels.desktop.in.in:12
+msgid "music;player;media;audio;decibels;"
+msgstr ""
+"music;player;media;audio;decibels;ساز;میوزک;موسیقی;چلیفوک;میڈیا;بننگ;توار;آواز"
+";آڈیو;اڈیو;ڈیسیبل;"
+
+#: data/org.gnome.Decibels.metainfo.xml.in.in:9
+msgid "The GNOME Project"
+msgstr "GNOME پروجیکٹ"
+
+#: data/org.gnome.Decibels.metainfo.xml.in.in:12
+msgid ""
+"An audio player that just plays audio files. It doesn't require an organized "
+"music library and won't overload you with tons of functionality."
+msgstr ""
+"اسہ بننگ کن فائل اتے چلیفوک اس ۔ دادے ہچو منظم او ساز نا مچی سے نا غرض اف و "
+"نمے بهاز آ کاریم تیٹ بوجھ کپک۔"
+
+#: data/org.gnome.Decibels.metainfo.xml.in.in:13
+msgid "Audio Player still offers advanced features such as:"
+msgstr "توار چلیفوک ٹی وام دا خاصیت اک اریر:"
+
+#: data/org.gnome.Decibels.metainfo.xml.in.in:15
+msgid "An elegant waveform of the track"
+msgstr "ٹریک نا زیبا او ویوفارم اس"
+
+#: data/org.gnome.Decibels.metainfo.xml.in.in:16
+msgid "Adjustable playback speed"
+msgstr "چلیفنگ نا تیزی زیات و کم مننگ کیک"
+
+#: data/org.gnome.Decibels.metainfo.xml.in.in:17
+msgid "Easy seek controls"
+msgstr "مون خیر کننگ کن آسان کنٹرولاک"
+
+#: data/org.gnome.Decibels.metainfo.xml.in.in:18
+msgid "Playing multiple files at the same time"
+msgstr "بهاز فائلاتے یکجفت چلیفنگ"
+
+#: data/player.blp:66
+msgid "Adjust Playback Speed"
+msgstr "تیزی اے کم زیات کبو"
+
+#: data/player.blp:78
+msgid "Skip Back 10s"
+msgstr "10s پدی جپبو"
+
+#: data/player.blp:105
+msgid "Skip Forward 10s"
+msgstr "10s مونی جپبو"
+
+#: data/shortcuts-dialog.blp:6
+msgctxt "shortcut window"
+msgid "General"
+msgstr "عام"
+
+#: data/shortcuts-dialog.blp:9
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "گونڈی تے نشان ایتبو"
+
+#: data/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "New Window"
+msgstr "پوسکن ونڈو اس"
+
+#: data/shortcuts-dialog.blp:19
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "بند کبو"
+
+#: data/shortcuts-dialog.blp:25
+msgctxt "shortcut window"
+msgid "Player"
+msgstr "چلیفوک"
+
+#: data/shortcuts-dialog.blp:28
+msgctxt "shortcut window"
+msgid "Open File"
+msgstr "فائل ملبو"
+
+#: data/shortcuts-dialog.blp:33
+msgctxt "shortcut window"
+msgid "Pause/Play"
+msgstr "سلیفبو/چلیفبو"
+
+#: data/shortcuts-dialog.blp:38
+msgctxt "shortcut window"
+msgid "Go Back 10 Seconds"
+msgstr "10 سیکنڈ پدی انبو"
+
+#: data/shortcuts-dialog.blp:43
+msgctxt "shortcut window"
+msgid "Go Forward 10 Seconds"
+msgstr "10 سیکنڈ مونی انبو"
+
+#: data/shortcuts-dialog.blp:49
+msgctxt "shortcut window"
+msgid "Playback Rate"
+msgstr "چلیفنگ نا تیزی"
+
+#: data/shortcuts-dialog.blp:52
+msgctxt "shortcut window"
+msgid "Increase Playback Rate"
+msgstr "چلیفنگ نا تیزی اے زیات کبو"
+
+#: data/shortcuts-dialog.blp:57
+msgctxt "shortcut window"
+msgid "Decrease Playback Rate"
+msgstr "چلیفنگ نا تیزی اے کم کبو"
+
+#: data/shortcuts-dialog.blp:62
+msgctxt "shortcut window"
+msgid "Reset Playback Rate"
+msgstr "چلیفنگ نا تیزی اے ریسیٹ کبو"
+
+#: data/volume-button.blp:28
+msgid "Mute/Unmute"
+msgstr "توار/بے توار"
+
+#. Translators: Replace "translator-credits" with your names, one name per line
+#: src/application.ts:76
+msgid "translator-credits"
+msgstr "Hammad Mengal <hammadalo99@gmail.com>"
+
+#: src/drag-overlay.ts:70
+msgid "Unable to access dropped files"
+msgstr "بٹوکا فائل اتسکان سرمننگ مفک"
+
+#: src/error.ts:42
+msgid "An unknown error happened"
+msgstr "ناچاہوک او ردی اس مس"
+
+#: src/player.ts:127
+msgid "Pause"
+msgstr "سلیفبو"
+
+#: src/player.ts:127
+msgid "Play"
+msgstr "چلیفبو"
+
+#: src/stream.ts:262
+msgid ""
+"File uses a format that cannot be played. Additional media codecs may be "
+"required."
+msgstr "فائل نا فارمیٹ چلینگپک۔ گیشتر میڈیا کوڈیک گرج مریک"
+
+#: src/stream.ts:274
+msgid ""
+"An error happened while trying to get information about the file. Please try "
+"again."
+msgstr "فائل نا باروٹ معلومات دو اتنگ نا وخت ردی اس مس۔ بخشنداری پدا وار اس خلبو۔"
+
+#: src/stream.ts:285
+msgid "File uses an invalid URI"
+msgstr "فائل رد او URI اس دو اتیک"
+
+#: src/stream.ts:296
+msgid "Reading the file’s information timed out. Please try again."
+msgstr "فائل نا معلومات اتے خواننگ نا وخت ایسر مس۔ بخشنداری پدا وار اس خلبو۔"
+
+#: src/stream.ts:404
+msgid "Unknown File"
+msgstr "ناچاہوک فائل"
+
+#: src/stream.ts:649
+msgid "The selected file doesn’t contain any audio"
+msgstr "گچین کروکا فائل ٹی ہچو توار اف"
+
+#: src/volume-button.ts:57
+msgid "Muted"
+msgstr "بے توار"
+
+#: src/volume-button.ts:58
+msgid "Full Volume"
+msgstr "پر توار"
+
+#. Translators: this is the percentage of the current volume,
+#. * as used in the tooltip, eg. "49 %".
+#. * Translate the "%d" to "%Id" if you want to use localised digits,
+#. * or otherwise translate the "%d" to "%d".
+#.
+#: src/volume-button.ts:66
+#, javascript-format
+msgctxt "volume percentage"
+msgid "%d %%"
+msgstr "%d %%"
+
+#: src/window.ts:132
+msgid "Audio files"
+msgstr "توار نا فائلاک"
+
+#: src/window.ts:139
+msgid "Open File"
+msgstr "فائل اس ملبو"
+
+#: src/window.ts:178
+msgid "No available audio file found"
+msgstr "ہچو توار نا فائل اس موجود اف"
+
+#: src/window.ts:190
+msgid "Directories Cannot Be Played"
+msgstr "ڈائریکٹریک چلینگ پسہ"
+
+#: src/window.ts:191
+msgid "Please select a file."
+msgstr "بخشنداری فائل اس گچین کبو۔"
+
+#: src/window.ts:197
+msgid "The selected file is not a regular file."
+msgstr "گچین مروکا فائل عام و فائل اس اف۔"
+
+#: src/window.ts:217
+msgid "No file was selected"
+msgstr "ہچو فائل اس گچین اف"
