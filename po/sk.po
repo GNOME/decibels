@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: decibels main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/decibels/-/issues\n"
-"POT-Creation-Date: 2026-04-11 17:13+0000\n"
+"POT-Creation-Date: 2026-12-07 09:20+0000\n"
 "PO-Revision-Date: 2026-04-29 20:52+0200\n"
 "Last-Translator: Nostragodus <nostragodus@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
@@ -17,34 +17,34 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: data/drag-overlay.blp:17
+#: data/drag-overlay.blp:22
 msgid "Drop Here to Open"
-msgstr "Pusti sem na otvorenie"
+msgstr "Sem presuňte súbor, ktorý chcete otvoriť"
 
-#: data/empty.blp:10
+#: data/empty.blp:12
 msgid "Play Audio Files"
-msgstr "Prehrávať audio súbory"
+msgstr "Prehrávať zvukové súbory"
 
-#: data/empty.blp:11
+#: data/empty.blp:13
 msgid "Drag and drop audio files here"
-msgstr "Potiahnite sem audio súbory"
+msgstr "Presuňte sem zvukové súbory"
 
-#: data/empty.blp:18
+#: data/empty.blp:20
 msgid "_Open…"
 msgstr "_Otvoriť…"
 
-#: data/error.blp:11 src/drag-overlay.ts:69 src/window.ts:126 src/window.ts:177
-#: src/window.ts:196 src/window.ts:216
+#: data/error.blp:13 src/drag-overlay.ts:64 src/window.ts:110 src/window.ts:161
+#: src/window.ts:180 src/window.ts:201
 msgid "File Cannot Be Played"
 msgstr "Súbor nie je možné prehrať"
 
-#: data/error.blp:18
+#: data/error.blp:20
 msgid "_Try Again…"
 msgstr "Skúsiť _znova…"
 
 #: data/header.blp:11
 msgid "Main Menu"
-msgstr "Hlavné menu"
+msgstr "Hlavná ponuka"
 
 #: data/header.blp:19
 msgid "New Window"
@@ -76,12 +76,16 @@ msgstr "Prehrávač zvuku"
 #: data/org.gnome.Decibels.desktop.in.in:4
 #: data/org.gnome.Decibels.metainfo.xml.in.in:5
 msgid "Play audio files"
-msgstr "Prehráva audio súbory"
+msgstr "Prehráva zvukové súbory"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.Decibels.desktop.in.in:12
 msgid "music;player;media;audio;decibels;"
 msgstr "hudba;prehrávač;médiá;zvuk;decibely;"
+
+#: data/org.gnome.Decibels.metainfo.xml.in.in:9
+msgid "The GNOME Project"
+msgstr "Projekt GNOME"
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:12
 msgid ""
@@ -93,11 +97,11 @@ msgstr ""
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:13
 msgid "Audio Player still offers advanced features such as:"
-msgstr "Prehrávač zvuku však ponúka aj pokročilé funkcie ako napríklad:"
+msgstr "Prehrávač zvuku však ponúka aj pokročilé funkcie, napríklad:"
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:15
 msgid "An elegant waveform of the track"
-msgstr "Elegantná zvuková vlna skladby"
+msgstr "Elegantné zobrazenie priebehu zvukového signálu"
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:16
 msgid "Adjustable playback speed"
@@ -105,21 +109,21 @@ msgstr "Nastaviteľná rýchlosť prehrávania"
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:17
 msgid "Easy seek controls"
-msgstr "Jednoduché ovládanie vyhľadávania"
+msgstr "Jednoduché ovládanie posunu v nahrávke"
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:18
 msgid "Playing multiple files at the same time"
 msgstr "Prehrávanie viacerých súborov naraz"
 
-#: data/player.blp:66
+#: data/player.blp:69
 msgid "Adjust Playback Speed"
 msgstr "Nastaviť rýchlosť prehrávania"
 
-#: data/player.blp:78
+#: data/player.blp:81
 msgid "Skip Back 10s"
 msgstr "Preskočiť dozadu o 10 s"
 
-#: data/player.blp:105
+#: data/player.blp:108
 msgid "Skip Forward 10s"
 msgstr "Preskočiť dopredu o 10 s"
 
@@ -156,12 +160,12 @@ msgstr "Otvoriť súbor"
 #: data/shortcuts-dialog.blp:33
 msgctxt "shortcut window"
 msgid "Pause/Play"
-msgstr "Pauza/Prehrať"
+msgstr "Pozastaviť/prehrať"
 
 #: data/shortcuts-dialog.blp:38
 msgctxt "shortcut window"
 msgid "Go Back 10 Seconds"
-msgstr "Vrátiť sa o 10 sekúnd späť"
+msgstr "Preskočiť o 10 sekúnd dozadu"
 
 #: data/shortcuts-dialog.blp:43
 msgctxt "shortcut window"
@@ -196,25 +200,25 @@ msgstr "Stlmiť/zrušiť stlmenie"
 #. Translators: Replace "translator-credits" with your names, one name per line
 #: src/application.ts:76
 msgid "translator-credits"
-msgstr "Nostragodus <nostragodus@gmail.com>,"
+msgstr "Nostragodus <nostragodus@gmail.com>"
 
-#: src/drag-overlay.ts:70
+#: src/drag-overlay.ts:65
 msgid "Unable to access dropped files"
-msgstr "Nie je možné získať prístup k potiahnutým súborom"
+msgstr "Nepodarilo sa získať prístup k presunutým súborom"
 
 #: src/error.ts:42
 msgid "An unknown error happened"
 msgstr "Vyskytla sa neznáma chyba"
 
-#: src/player.ts:127
+#: src/player.ts:123
 msgid "Pause"
-msgstr "Pauza"
+msgstr "Pozastaviť"
 
-#: src/player.ts:127
+#: src/player.ts:123
 msgid "Play"
 msgstr "Prehrať"
 
-#: src/stream.ts:262
+#: src/stream.ts:261
 msgid ""
 "File uses a format that cannot be played. Additional media codecs may be "
 "required."
@@ -222,72 +226,72 @@ msgstr ""
 "Súbor používa formát, ktorý nie je možné prehrať. Možno budú potrebné ďalšie "
 "mediálne kodeky."
 
-#: src/stream.ts:274
+#: src/stream.ts:273
 msgid ""
 "An error happened while trying to get information about the file. Please try "
 "again."
 msgstr ""
 "Pri pokuse o získanie informácií o súbore došlo k chybe. Skúste to znova."
 
-#: src/stream.ts:285
+#: src/stream.ts:284
 msgid "File uses an invalid URI"
-msgstr "Súbor používa neplatný URI"
+msgstr "Súbor používa neplatný identifikátor URI"
 
-#: src/stream.ts:296
+#: src/stream.ts:295
 msgid "Reading the file’s information timed out. Please try again."
-msgstr "Čítanie informácií o súbore vypršalo. Skúste to znova."
+msgstr "Vypršal časový limit na čítanie informácií o súbore. Skúste to znova."
 
-#: src/stream.ts:404
+#: src/stream.ts:403
 msgid "Unknown File"
 msgstr "Neznámy súbor"
 
-#: src/stream.ts:649
+#: src/stream.ts:641
 msgid "The selected file doesn’t contain any audio"
 msgstr "Vybraný súbor neobsahuje žiadny zvuk"
 
-#: src/volume-button.ts:57
+#: src/volume-button.ts:56
 msgid "Muted"
 msgstr "Stlmené"
 
-#: src/volume-button.ts:58
+#: src/volume-button.ts:57
 msgid "Full Volume"
-msgstr "Plná hlasitosť"
+msgstr "Maximálna hlasitosť"
 
 #. Translators: this is the percentage of the current volume,
 #. * as used in the tooltip, eg. "49 %".
 #. * Translate the "%d" to "%Id" if you want to use localised digits,
 #. * or otherwise translate the "%d" to "%d".
 #.
-#: src/volume-button.ts:66
+#: src/volume-button.ts:65
 #, javascript-format
 msgctxt "volume percentage"
 msgid "%d %%"
 msgstr "%d %%"
 
-#: src/window.ts:132
+#: src/window.ts:116
 msgid "Audio files"
 msgstr "Zvukové súbory"
 
-#: src/window.ts:139
+#: src/window.ts:123
 msgid "Open File"
 msgstr "Otvoriť súbor"
 
-#: src/window.ts:178
+#: src/window.ts:162
 msgid "No available audio file found"
-msgstr "Nebol nájdený žiadny dostupný zvukový súbor"
+msgstr "Nenašiel sa žiadny dostupný zvukový súbor"
 
-#: src/window.ts:190
+#: src/window.ts:174
 msgid "Directories Cannot Be Played"
 msgstr "Adresáre nie je možné prehrávať"
 
-#: src/window.ts:191
+#: src/window.ts:175
 msgid "Please select a file."
 msgstr "Vyberte súbor, prosím."
 
-#: src/window.ts:197
+#: src/window.ts:181
 msgid "The selected file is not a regular file."
 msgstr "Vybraný súbor nie je bežný súbor."
 
-#: src/window.ts:217
+#: src/window.ts:202
 msgid "No file was selected"
 msgstr "Nebol vybraný žiadny súbor"
