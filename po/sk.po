@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: decibels main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/decibels/-/issues\n"
 "POT-Creation-Date: 2026-12-07 09:20+0000\n"
-"PO-Revision-Date: 2026-04-29 20:52+0200\n"
+"PO-Revision-Date: 2026-12-26 16:32+0100\n"
 "Last-Translator: Nostragodus <nostragodus@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -19,11 +19,11 @@ msgstr ""
 
 #: data/drag-overlay.blp:22
 msgid "Drop Here to Open"
-msgstr "Sem presuňte súbor, ktorý chcete otvoriť"
+msgstr "Pustením sem súbor otvoríte"
 
 #: data/empty.blp:12
 msgid "Play Audio Files"
-msgstr "Prehrávať zvukové súbory"
+msgstr "Prehrávanie zvukových súborov"
 
 #: data/empty.blp:13
 msgid "Drag and drop audio files here"
@@ -91,17 +91,15 @@ msgstr "Projekt GNOME"
 msgid ""
 "An audio player that just plays audio files. It doesn't require an organized "
 "music library and won't overload you with tons of functionality."
-msgstr ""
-"Prehrávač zvuku, ktorý prehráva len zvukové súbory. Nevyžaduje organizovanú "
-"hudobnú knižnicu a nezahlcuje vás množstvom funkcií."
+msgstr "Jednoduchý prehrávač zvukových súborov nepotrebuje usporiadanú hudobnú knižnicu a nezahltí vás množstvom funkcií."
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:13
 msgid "Audio Player still offers advanced features such as:"
-msgstr "Prehrávač zvuku však ponúka aj pokročilé funkcie, napríklad:"
+msgstr "Prehrávač zvuku ponúka aj pokročilé funkcie, napríklad:"
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:15
 msgid "An elegant waveform of the track"
-msgstr "Elegantné zobrazenie priebehu zvukového signálu"
+msgstr "Prehľadné zobrazenie priebehu zvukovej vlny"
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:16
 msgid "Adjustable playback speed"
@@ -109,7 +107,7 @@ msgstr "Nastaviteľná rýchlosť prehrávania"
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:17
 msgid "Easy seek controls"
-msgstr "Jednoduché ovládanie posunu v nahrávke"
+msgstr "Jednoduchý posun v nahrávke"
 
 #: data/org.gnome.Decibels.metainfo.xml.in.in:18
 msgid "Playing multiple files at the same time"
@@ -165,7 +163,7 @@ msgstr "Pozastaviť/prehrať"
 #: data/shortcuts-dialog.blp:38
 msgctxt "shortcut window"
 msgid "Go Back 10 Seconds"
-msgstr "Preskočiť o 10 sekúnd dozadu"
+msgstr "Vrátiť sa o 10 sekúnd späť"
 
 #: data/shortcuts-dialog.blp:43
 msgctxt "shortcut window"
@@ -204,7 +202,7 @@ msgstr "Nostragodus <nostragodus@gmail.com>"
 
 #: src/drag-overlay.ts:65
 msgid "Unable to access dropped files"
-msgstr "Nepodarilo sa získať prístup k presunutým súborom"
+msgstr "K presunutým súborom sa nepodarilo získať prístup"
 
 #: src/error.ts:42
 msgid "An unknown error happened"
@@ -212,7 +210,7 @@ msgstr "Vyskytla sa neznáma chyba"
 
 #: src/player.ts:123
 msgid "Pause"
-msgstr "Pozastaviť"
+msgstr "Pauza"
 
 #: src/player.ts:123
 msgid "Play"
@@ -235,11 +233,11 @@ msgstr ""
 
 #: src/stream.ts:284
 msgid "File uses an invalid URI"
-msgstr "Súbor používa neplatný identifikátor URI"
+msgstr "Súbor má neplatný identifikátor URI"
 
 #: src/stream.ts:295
 msgid "Reading the file’s information timed out. Please try again."
-msgstr "Vypršal časový limit na čítanie informácií o súbore. Skúste to znova."
+msgstr "Časový limit na načítanie informácií o súbore vypršal. Skúste to znova."
 
 #: src/stream.ts:403
 msgid "Unknown File"
@@ -255,7 +253,7 @@ msgstr "Stlmené"
 
 #: src/volume-button.ts:57
 msgid "Full Volume"
-msgstr "Maximálna hlasitosť"
+msgstr "Plná hlasitosť"
 
 #. Translators: this is the percentage of the current volume,
 #. * as used in the tooltip, eg. "49 %".
